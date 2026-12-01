@@ -1,5 +1,5 @@
 {
-  "next_index": 43,
+  "next_index": 44,
   "platforms": {
     "01-tweezers": {
       "telegram": true,
@@ -167,6 +167,10 @@
       "instagram": true
     },
     "28-between-events": {
+      "telegram": true,
+      "instagram": true
+    },
+    "practice-23-care-control": {
       "telegram": true,
       "instagram": true
     }
