@@ -34,7 +34,6 @@ These variants use new crops of Johanga's existing personal photos. Rows with pe
 |---|---|---|
 | practice-23-care-control | practice-11-rhythm.jpg | забота и контакт с ребёнком |
 | practice-24-live-group | practice-06-noise.jpg | живая сцена с детьми и включённость |
-| practice-29-family | practice-20-everyday.jpg | ждёт замены: семейный контакт в быту |
 | article-02-awareness-not-calm | practice-07-anxiety.jpg | ждёт замены: живое состояние вместо идеального спокойствия |
 | article-04-gratitude-practice | practice-04-small-wishes.jpg | ждёт замены: простая повседневная благодарность |
 | article-05-self-regulation-techniques | practice-01-morning-body.jpg | ждёт замены: телесная саморегуляция |
@@ -52,3 +51,9 @@ The portrait for `practice-30-hear-yourself` also awaits replacement: the source
 | article-01-growth-without-force | 7 | широкий вид на горы |
 | article-03-coaching-vs-motivation-therapy | 9 | портрет со стаканом у моря |
 | article-06-growth-without-violence | 6 | взгляд вдаль на фоне зелени |
+
+## Photo From December 22, 2026
+
+| Post ID | Attachment number | Visual note |
+|---|---|---|
+| practice-29-family | 1 | танец на кухне, живой домашний кадр |
