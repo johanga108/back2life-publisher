@@ -28,20 +28,27 @@ First batch of real-photo images for the practice/life series.
 
 ## Reused Personal Photo Set
 
-These future-post variants use new crops of Johanga's existing personal photos.
+These variants use new crops of Johanga's existing personal photos. Rows with pending replacements keep their current assets until a new photo is available.
 
 | Post ID | Source image | Visual note |
 |---|---|---|
 | practice-23-care-control | practice-11-rhythm.jpg | забота и контакт с ребёнком |
 | practice-24-live-group | practice-06-noise.jpg | живая сцена с детьми и включённость |
-| practice-25-efficiency | practice-19-no-rush.jpg | пауза на балконе вместо гонки |
-| practice-26-message | practice-10-pause.jpg | остановка перед реакцией |
-| practice-27-listening | practice-21-return-phrase.jpg | внимание и слушание в движении |
-| practice-28-signs | practice-17-week-goal.jpg | опора и проверка направления |
-| practice-29-family | practice-20-everyday.jpg | семейный контакт в быту |
-| article-01-growth-without-force | practice-02-resistance.jpg | спокойное движение без давления |
-| article-02-awareness-not-calm | practice-07-anxiety.jpg | живое состояние вместо идеального спокойствия |
-| article-03-coaching-vs-motivation-therapy | practice-30-hear-yourself.jpg | личный портрет и профессиональное присутствие |
-| article-04-gratitude-practice | practice-04-small-wishes.jpg | простая повседневная благодарность |
-| article-05-self-regulation-techniques | practice-01-morning-body.jpg | телесная саморегуляция |
-| article-06-growth-without-violence | practice-08-weather.jpg | мягкость, простор и собственный ритм |
+| practice-29-family | practice-20-everyday.jpg | ждёт замены: семейный контакт в быту |
+| article-02-awareness-not-calm | practice-07-anxiety.jpg | ждёт замены: живое состояние вместо идеального спокойствия |
+| article-04-gratitude-practice | practice-04-small-wishes.jpg | ждёт замены: простая повседневная благодарность |
+| article-05-self-regulation-techniques | practice-01-morning-body.jpg | ждёт замены: телесная саморегуляция |
+
+The portrait for `practice-30-hear-yourself` also awaits replacement: the source photo has already appeared on the cover of the «А жить с этим как?» rubric.
+
+## Photos From December 17, 2026
+
+| Post ID | Attachment number | Visual note |
+|---|---|---|
+| practice-25-efficiency | 4 | пауза у перил на фоне гор |
+| practice-26-message | 1 | портрет в профиль |
+| practice-27-listening | 3 | взгляд вдаль, открытое небо |
+| practice-28-signs | 8 | шаг по траве у моря |
+| article-01-growth-without-force | 7 | широкий вид на горы |
+| article-03-coaching-vs-motivation-therapy | 9 | портрет со стаканом у моря |
+| article-06-growth-without-violence | 6 | взгляд вдаль на фоне зелени |
