@@ -1,5 +1,5 @@
 {
-  "next_index": 46,
+  "next_index": 47,
   "platforms": {
     "01-tweezers": {
       "telegram": true,
@@ -179,6 +179,10 @@
       "instagram": true
     },
     "practice-24-live-group": {
+      "telegram": true,
+      "instagram": true
+    },
+    "20-walks": {
       "telegram": true,
       "instagram": true
     }
